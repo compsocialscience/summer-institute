@@ -318,20 +318,6 @@ The following sites received TOM funding for the 2026 cycle. Each location contr
   <div class="col-sm-4 mb-5">
     <div class="card border-0">
       <div class="embed-responsive embed-responsive-16by9">
-        <img class="embed-responsive-item card-img-top" src="{{ site.baseurl }}/assets/images/amu-website.JPG" alt="AMU Law" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h5 class="card-title">SICSS-AMU/Law</h5>
-        <h6 class="card-subtitle mb-2 text-muted">Adam Mickiewicz University, Poznań</h6>
-        <p class="card-text">September 7–18, 2026</p>
-        <a href="{{ site.baseurl }}/2026/amu-law" class="btn btn-dark btn-sm">Learn More</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="col-sm-4 mb-5">
-    <div class="card border-0">
-      <div class="embed-responsive embed-responsive-16by9">
         <img class="embed-responsive-item card-img-top" src="{{ site.baseurl }}/assets/images/2026_eidaes_photo.jpeg" alt="Buenos Aires" loading="lazy">
       </div>
       <div class="card-body">

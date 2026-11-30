@@ -14,7 +14,6 @@ This page includes post-mortem reports from all locations in order to facilitate
 
 Skip to:
 
-- [SICSS-AMU/Law](#amu-law)
 - [SICSS-Bogota](#bogota)
 - [SICSS-Brazil](#brazil)
 - [SICSS-Buenos Aires](#buenos-aires)
@@ -41,32 +40,6 @@ Skip to:
 - [SICSS-UW](#uw)
 - [SICSS-Nigeria (Uyo)](#uyo)
 - [SICSS-WITS-StAndrews](#wits-standrews)
-
-
----
-
-<h2 class="display-4" id="amu-law">SICSS-AMU/Law</h2>
-
-*Adam Mickiewicz University, Poznan &mdash; September 7-18, 2026*
-
-<!--
-For guide & instructions on adding post-mortems, see: https://github.com/compsocialscience/summer-institute/blob/master/documentation/adding-post-mortems.md
-
-**How the Institute was run:**
-
-[Describe the overall structure, format (in-person/virtual/hybrid), number of participants,
-selection process, schedule, speakers, and any notable features of how your site was organized.]
-
-**What worked well:**
-
-[Describe what aspects of the program you felt were most successful - e.g., specific sessions,
-community-building activities, logistics, outreach strategies, etc.]
-
-**What we will do differently next time:**
-
-[Describe what you would change or improve for future editions - e.g., scheduling adjustments,
-participant selection, technical infrastructure, communication, etc.]
--->
 
 
 ---
